@@ -39,7 +39,7 @@ jobs:
 
       - name: Build Bootstrap CSS
         run: |
-          npm i bootstrap autoprefixer upath sass shelljs
+          npm i bootstrap autoprefixer upath sass@1.109.0 shelljs
           node src/build-scss.js
           node src/build-scripts.js
           node src/build-assets.js
