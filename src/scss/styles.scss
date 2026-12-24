@@ -17,26 +17,24 @@
 }
 
 // Import custom variables and override default Bootstrap variables
-@use "./variables" as *;
+@import "./variables.scss";
 
 // Import Bootstrap
-@use "bootstrap" as * with (
-  $dark: $dark
-);
+@import "bootstrap/scss/bootstrap.scss";
 
 // Import custom styles
-@use "./global";
+@import "./global.scss";
 
 // Components
 // @import "./components/buttons.scss";
 // @import "./components/dividers.scss";
-@use "./components/navbar";
-@use "./components/section";
+@import "./components/navbar.scss";
+@import "./components/section.scss";
 
 // Sections
-@use "./sections/masthead";
-@use "./sections/project";
+@import "./sections/masthead.scss";
+@import "./sections/project.scss";
 // @import "./sections/portfolio.scss";
 
 // CodeBlocks
-@use "./highlight";
+@import "./highlight.scss";

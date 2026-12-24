@@ -11,9 +11,8 @@ const destPath = upath.resolve(upath.dirname(__filename), '../static/css/styles.
 
 module.exports = function renderSCSS() {
     
-    const results = sass.compileString(`@use "${stylesPath}";`, {
-        loadPaths: [upath.resolve(upath.dirname(__filename), '../node_modules')],
-        quietDeps: true
+    const results = sass.compileString(`@import "${stylesPath}";`, {
+        loadPaths: [upath.resolve(upath.dirname(__filename), '../node_modules')]
       });
 
     const destPathDirname = upath.dirname(destPath);
