@@ -3,6 +3,8 @@
 // 
 
 // Navbar basic styling
+@use "../variables" as *;
+
 .navbar {
 	color: #fff;
 	padding: 5px 16px;

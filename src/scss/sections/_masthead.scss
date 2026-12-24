@@ -1,6 +1,8 @@
 // 
 // Masthead
 // 
+@use "bootstrap" as *;
+@use "../variables" as *;
 
 header.masthead {
     height: calc(100vh - $navbar-height);
