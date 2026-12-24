@@ -1,5 +1,5 @@
 baseURL = 'https://henrysky.github.io/'
-languageCode = 'en-ca'
+locale = 'en-ca'
 enableGitInfo = true
 
 [params]
@@ -33,8 +33,8 @@ enableGitInfo = true
 
 [languages]
   [languages.en]
-    languageCode = "en-CA"
-    languageName = "English"
+    locale = "en-CA"
+    label = "English"
     title = '''Henry Leung's Personal Website'''
     [languages.en.params]
       authors = 'Henry W. Leung'
@@ -42,8 +42,8 @@ enableGitInfo = true
       lastupdate = 'Last Updated'
       copyright = 'Copyrighted'
   [languages.zh]
-    languageCode = "zh-yue"
-    languageName = "Cantonese"
+    locale = "zh-yue"
+    label = "Cantonese"
     title = 'Henry Leung 嘅個人網站'
     [languages.zh.params]
       authors = '梁瑋軒'
